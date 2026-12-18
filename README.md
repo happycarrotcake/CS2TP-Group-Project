@@ -54,7 +54,7 @@ This project is managed using the **Kanban (Agile)** methodology, chosen for its
 | Username | Name | Role |
 | :--- | :--- | :--- |
 |aishajama1| Aisha Jama | Frontend Development  |
-|happychocolatecake| Aishah Hussain | Fullstack & DB Lead  |
+|happycarrotcake| Aishah Hussain | Fullstack & DB Lead  |
 |Samdoses| Samuel D'Souza | Frontend Development / UI  |
 |ZainKhan-19| Zain Khan | Frontend Development  |
 |mnm-hbtl| Mohamoud Mohamoud | Backend Development  |
